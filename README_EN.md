@@ -121,6 +121,10 @@ After registering an account on the [Comake community](https://www.comake.online
         echo "machine git.sigmastar.com.cn login <email> password <Token>" >> ~/.netrc
         chmod 600 ~/.netrc
 
+    Example:
+
+    ![Example of writing download credentials to the local .netrc file](mymedia/gitweb-key-example.png)
+
 2. Install the `repo` multi-repository management tool (the download script uses it to fetch the SDK source code):
 
         sudo wget https://mirrors.tuna.tsinghua.edu.cn/git/git-repo -O /usr/bin/repo
